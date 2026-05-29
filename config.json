@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "api_host": "http://你的服务器IP:端口",
+  "app_name": "软件库",
+  "update_time": "2026-05-29",
+
+  "banners": [
+    { "title": "AI绘图工具合集", "desc": "最全AI绘画软件一站下载" },
+    { "title": "怀旧游戏专区", "desc": "FC·GBA·PSP经典模拟器合集" },
+    { "title": "装机必备工具箱", "desc": "新机到手第一件事，10款精选" }
+  ],
+
+  "announcements": [
+    { "id": 1, "title": "AI绘图工具合集已上线", "body": "最全AI绘画软件一站下载，持续更新中" },
+    { "id": 2, "title": "系统维护通知", "body": "6月1日凌晨2:00-4:00服务器升级" },
+    { "id": 3, "title": "新增怀旧游戏专区", "body": "FC·GBA·PSP经典游戏一站式体验" }
+  ],
+
+  "ticker": "AI绘图工具合集已上线，持续更新中... ｜ 6月1日凌晨服务器升级维护 ｜ 新增怀旧游戏专区",
+
+  "categories": [
+    { "name": "社交", "icon": "chat" },
+    { "name": "游戏", "icon": "gamepad" },
+    { "name": "工具", "icon": "tool" },
+    { "name": "影视", "icon": "movie" },
+    { "name": "音乐", "icon": "music" },
+    { "name": "阅读", "icon": "book" }
+  ],
+
+  "discover_tabs": [
+    {
+      "name": "精选专题",
+      "layout": "grid2",
+      "items": [
+        { "icon": "palette", "title": "AI创意工具", "desc": "绘画·写作·设计" },
+        { "icon": "gamepad", "title": "怀旧游戏厅", "desc": "FC·GBA·PSP" },
+        { "icon": "wrench", "title": "系统工具", "desc": "清理·加速·美化" },
+        { "icon": "tv", "title": "追剧神器", "desc": "免费影视·动漫" }
+      ]
+    },
+    {
+      "name": "实用功能",
+      "layout": "grid3",
+      "items": [
+        { "icon": "film", "title": "影视大全", "desc": "免费观影" },
+        { "icon": "music", "title": "音乐解析", "desc": "全网下载" },
+        { "icon": "video", "title": "短视频解析", "desc": "去水印" },
+        { "icon": "heart", "title": "美女视频", "desc": "精选内容" },
+        { "icon": "newspaper", "title": "每日早报", "desc": "热点速览" },
+        { "icon": "gift", "title": "福利专区", "desc": "限时免费" }
+      ]
+    },
+    {
+      "name": "怀旧游戏",
+      "layout": "row",
+      "items": [
+        { "icon": "ghost", "title": "FC·GBA·PSP模拟器", "desc": "经典游戏一站式体验" },
+        { "icon": "gamepad", "title": "街机游戏合集", "desc": "拳皇·街霸·合金弹头" },
+        { "icon": "joystick", "title": "NDS/3DS模拟器", "desc": "口袋妖怪·塞尔达·马里奥" }
+      ]
+    }
+  ]
+}
